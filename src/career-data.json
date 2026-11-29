@@ -239,6 +239,14 @@
       "roadmapSlugs": [
         "library-science"
       ]
+    },
+    {
+      "id": "exercise-physiologists",
+      "title": "Exercise physiologists",
+      "occupationCode": "29-1128",
+      "roadmapSlugs": [
+        "kinesiology"
+      ]
     }
   ],
   "degreeFields": [
@@ -494,6 +502,10 @@
     },
     "social-work": {
       "careerId": "social-workers"
+    },
+    "kinesiology": {
+      "careerId": "exercise-physiologists",
+      "note": "This occupation represents the exercise physiology path. School physical education, athletic training, coaching and physical therapy have separate wages and outlooks."
     }
   },
   "datasets": [
@@ -628,6 +640,10 @@
         {
           "careerId": "librarians-and-media-collections-specialists",
           "value": 68270
+        },
+        {
+          "careerId": "exercise-physiologists",
+          "value": 59460
         }
       ]
     },
@@ -802,6 +818,11 @@
           "value": 3.3,
           "sourceTitle": "Librarian",
           "sourceUrl": "https://www.careerexplorer.com/careers/librarian/satisfaction/"
+        },
+        {
+          "careerId": "exercise-physiologists",
+          "value": 3.3,
+          "sourceUrl": "https://www.careerexplorer.com/careers/exercise-physiologist/satisfaction/"
         }
       ]
     },
@@ -1214,6 +1235,10 @@
         {
           "careerId": "librarians-and-media-collections-specialists",
           "value": 20.32
+        },
+        {
+          "careerId": "exercise-physiologists",
+          "value": 0.0
         }
       ]
     },
@@ -1351,6 +1376,10 @@
         {
           "careerId": "librarians-and-media-collections-specialists",
           "value": 25.43
+        },
+        {
+          "careerId": "exercise-physiologists",
+          "value": 12.27
         }
       ]
     }
@@ -1514,6 +1543,11 @@
         "jobs": 142300,
         "growthPercent": 2.6,
         "annualOpenings": 12600
+      },
+      "exercise-physiologists": {
+        "jobs": 21200,
+        "growthPercent": 12.8,
+        "annualOpenings": 1400
       }
     }
   }

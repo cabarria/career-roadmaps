@@ -4776,6 +4776,159 @@
           "caveats": "Abstract read, slides not; one institution's eBook test records; accuracy depends on field and model (up to 99% on title and author, under 50% on subject and genre); does not measure employment."
         }
       ]
+    },
+    "exercise-physiologists": {
+      "slug": "kinesiology",
+      "scope": "Exercise physiologists across clinical and nonclinical settings. This occupation excludes school PE teachers, athletic trainers, physical therapists and fitness instructors.",
+      "current": "Exercise physiologists explain tests, develop programs and supervise participants. A 2024 study found that tested ChatGPT output covered 41.2% of benchmark exercise recommendation content, with screening a notable source of discrepancies. OpenCap shows that computer vision can estimate motion in a bounded validation study. An Australian trial of remote cardiac rehabilitation combined smartphone monitoring with human mentoring. These studies report capabilities or outcomes in defined settings. They do not measure U.S. exercise physiologists' workplace adoption or hiring. Anthropic reports 0% observed exposure in its Claude-based measure, and Microsoft reports 12.27 points in its Copilot-based applicability index. These are separate measures of tool use and task coverage. [Zaleski et al.](https://mededu.jmir.org/2024/1/e51308/) · [OpenCap validation](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011462) · [Home cardiac rehabilitation trial](https://pubmed.ncbi.nlm.nih.gov/24973083/) · [Published indicator methodology](../../../docs/ai-resilience/comparison-indicators.md)",
+      "scenario": "If employers deploy approved documentation tools and remote monitoring with defined escalation procedures, early-career staff could spend less time preparing handouts or transcribing readings and more time explaining results, coaching and checking data. Remote services might extend program capacity where staffing and reimbursement support them. Screening, physical supervision and emergency response still depend on qualified staff. Limited access, unreliable measurements or restrictive policies could slow rollout. There is insufficient evidence to predict a change in hiring.",
+      "preparation": [
+        "Seek supervised teaching, testing or coaching experience. For clinical exercise physiology, log qualifying patient-facing activities and check the program's accreditation route and hour requirements.",
+        "Practice spotting unreliable readings, explaining limitations and adapting sessions to a participant or class.",
+        "Compare draft solutions against source standards, document how you verified them and protect identifiable student and patient data."
+      ],
+      "limitations": "The selected tasks cover a small part of the occupation. Task ratings measure importance. The studies cover a specific chatbot test, a laboratory motion analysis and an Australian remote care program. A RAND survey measured school AI use across selected subjects and does not provide an estimate for PE teachers. There is no representative estimate of task time, clinical exercise physiologist adoption or AI-related hiring change in the sources reviewed. The profile supports no composite resilience score. [RAND teacher survey](https://www.rand.org/pubs/research_reports/RRA134-25.html)",
+      "tasks": [
+        {
+          "id": "19194",
+          "code": "29-1128.00",
+          "task": "Explain exercise or testing procedures to participants.",
+          "role": "AI-assisted",
+          "interpretation": "Tools can draft explanations. The physiologist adjusts them for the participant and checks their understanding.",
+          "importance": 4.83,
+          "ratingDate": "08/2026"
+        },
+        {
+          "id": "19193",
+          "code": "29-1128.00",
+          "task": "Design exercise programs within professional and regulatory standards.",
+          "role": "AI-assisted",
+          "interpretation": "A model can suggest a draft. The physiologist screens risk, checks the plan against standards and determines progression.",
+          "importance": 4.83,
+          "ratingDate": "08/2026"
+        },
+        {
+          "id": "19200",
+          "code": "29-1128.00",
+          "task": "Supervise participants during exercise across levels of clinical risk.",
+          "role": "human-led",
+          "interpretation": "Remote monitoring can collect observations. Staff decide when to stop a session, intervene or escalate.",
+          "importance": 4.65,
+          "ratingDate": "08/2026"
+        },
+        {
+          "id": "19212",
+          "code": "29-1128.00",
+          "task": "Respond to signs of distress and provide appropriate emergency care.",
+          "role": "human-led",
+          "interpretation": "Alerts may support recognition. On-site staff initiate emergency procedures, provide care within scope and coordinate escalation.",
+          "importance": 4.61,
+          "ratingDate": "08/2026"
+        },
+        {
+          "id": "19207",
+          "code": "29-1128.00",
+          "task": "Interview participants about their medical history and goals.",
+          "role": "human-led",
+          "interpretation": "Intake tools can organize information. Staff clarify omissions, interpret red flags and discuss feasible goals with the participant.",
+          "importance": 4.58,
+          "ratingDate": "08/2026"
+        },
+        {
+          "id": "19192",
+          "code": "29-1128.00",
+          "task": "Demonstrate equipment use and exercise technique.",
+          "role": "human-led",
+          "interpretation": "Video can supplement instruction. The physiologist checks equipment fit, observes movement and adapts cues in the moment.",
+          "importance": 4.57,
+          "ratingDate": "08/2026"
+        }
+      ],
+      "paths": [
+        {
+          "id": "kinesiology-path-01",
+          "title": "School Physical Education",
+          "setting": "Schools",
+          "matchQuality": "proxy",
+          "assessment": "AI could draft lesson variations and rubrics. Teachers manage group safety, adapt instruction and assess movement in real time."
+        },
+        {
+          "id": "kinesiology-path-02",
+          "title": "Exercise Physiology & Cardiac Rehab",
+          "setting": "Hospital, rehabilitation and exercise testing settings",
+          "matchQuality": "exact",
+          "assessment": "Tools can draft instructions or summarize monitoring logs. Individual screening, supervised testing and clinical escalation remain with qualified staff."
+        },
+        {
+          "id": "kinesiology-path-03",
+          "title": "Athletic Training",
+          "setting": "Schools, sports teams and clinics",
+          "matchQuality": "exact",
+          "assessment": "Documentation and recorded movement review could be assisted. Injury evaluation and emergency coverage require qualified staff and state-specific practice authority."
+        },
+        {
+          "id": "kinesiology-path-04",
+          "title": "Physical Therapy",
+          "setting": "Clinics, hospitals and home health",
+          "matchQuality": "exact",
+          "assessment": "Video and practice logs can assist follow-up. Licensed therapists remain responsible for evaluation, treatment decisions and progression."
+        },
+        {
+          "id": "kinesiology-path-05",
+          "title": "Strength & Conditioning",
+          "setting": "Team facilities and performance centers",
+          "matchQuality": "narrower",
+          "assessment": "Tools may propose templates and summarize workload. Coaches interpret athlete readiness, observe technique and adjust training on the floor."
+        },
+        {
+          "id": "kinesiology-path-06",
+          "title": "Fitness & Community Programs",
+          "setting": "Gyms, campus recreation and community programs",
+          "matchQuality": "narrower",
+          "assessment": "Consumer tools can supply generic routines. Instructors demonstrate, cue and adapt programs for individuals and groups."
+        },
+        {
+          "id": "kinesiology-path-07",
+          "title": "University Teaching & Research",
+          "setting": "Universities and human-movement labs",
+          "matchQuality": "proxy",
+          "assessment": "AI can assist with code, materials and pose estimation. Researchers remain responsible for study design, consent, measurement validation and interpretation."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Exercise Recommendations Provided by an AI-Based Chatbot",
+          "url": "https://mededu.jmir.org/2024/1/e51308/",
+          "type": "mixed-methods model benchmark",
+          "date": "2024-01-10",
+          "locator": "Abstract and Results",
+          "caveats": "Benchmarked generated advice in a scripted evaluation. No patient outcomes or representative use estimate."
+        },
+        {
+          "name": "Updated ACSM-EP and ACSM-CEP Certification Eligibility Requirements",
+          "url": "https://acsm.org/updated-acsm-ep-and-acsm-cep-certifications-requirements-and-accreditation/",
+          "type": "professional credential guidance",
+          "date": "2026-02-06",
+          "locator": "Clinical Exercise Physiology Experience Requirements",
+          "caveats": "Certification eligibility guidance. Requirements for employers, regulators and practice settings vary."
+        },
+        {
+          "name": "Smartphone-based home care for cardiac rehabilitation",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24973083/",
+          "type": "randomized trial of digital care",
+          "date": "2014",
+          "locator": "Abstract and Methods",
+          "caveats": "Evaluates a smartphone-enabled care program. No generative AI intervention or staffing comparison."
+        },
+        {
+          "name": "OpenCap: Human movement dynamics from smartphone videos",
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011462",
+          "type": "computer-vision validation study",
+          "date": "2023-10-19",
+          "locator": "Methods and Results",
+          "caveats": "Small healthy-adult validation sample and selected movements. Generalization requires further testing."
+        }
+      ]
     }
   }
 }
