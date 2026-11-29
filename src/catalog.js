@@ -1,6 +1,6 @@
 import {
   Atom, BrainCircuit, BriefcaseBusiness, ChartCandlestick, ChartNoAxesCombined,
-  CircuitBoard, ClefTreble, ClipboardPlus, CodeXml, Cog, Dna, DraftingCompass, Feather,
+  CircuitBoard, ClefTreble, ClipboardPlus, CodeXml, Cog, Dna, DraftingCompass, Dumbbell, Feather,
   Gamepad2, GraduationCap, HandHeart, HardHat, HeartPulse, Landmark, Leaf,
   Lightbulb, LibraryBig, MessagesSquare, Palette, Pill, Scale, Sigma, Stethoscope, Telescope,
   WalletCards,
@@ -43,6 +43,7 @@ const sections = [
     accent: '#8fdfc4',
     description: 'Study living systems and explore paths in patient care and biomedical research.',
     fields: [
+      ['kinesiology', 'Kinesiology & Physical Education', 'Study human movement and explore exercise science, PE teaching, coaching, and rehabilitation.', '#d5f77b', Dumbbell],
       ['medicine-premed', 'Medicine (Pre-Med)', 'Follow the path from pre-med preparation to residency and clinical practice.', '#edac98', Stethoscope],
       ['molecular-biology', 'Molecular Biology', 'Study genes, proteins, and cells in research and biotechnology.', '#83d7aa', Dna],
       ['neuroscience', 'Neuroscience', 'Explore the brain and nervous system across lab, clinical, and industry paths.', '#c3a7fd', BrainCircuit],

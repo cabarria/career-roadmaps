@@ -24,6 +24,7 @@ OCCUPATIONS = {
     2100: "lawyers",
     2850: "writers-and-authors",
     3050: "pharmacists",
+    3235: "exercise-physiologists",
     3255: "registered-nurses",
 }
 FIELDS = ["year", "wrkstat", "occ10", "satjob", "wtssnrps", "vstrat", "vpsu", "fileversion"]
