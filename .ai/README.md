@@ -7,6 +7,7 @@ This repository follows the `.ai/` folder pattern (generator 3.1.0). `.ai/` is t
 | [build-roadmap](skills/build-roadmap/SKILL.md) | Research and build a field-of-study roadmap |
 | [research-ai-resilience](skills/research-ai-resilience/SKILL.md) | Research AI effects, task evidence and career pathways |
 | [update-career-comparisons](skills/update-career-comparisons/SKILL.md) | Research and maintain published comparison data |
+| [session-handoff](skills/session-handoff/SKILL.md) | Write a local `HANDOFF.md` at the end of a session so the next one can resume |
 
 | Canonical source | Claude Code | Codex | GitHub Copilot |
 | --- | --- | --- | --- |

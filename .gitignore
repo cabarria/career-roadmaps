@@ -10,3 +10,6 @@ dist/
 .npmrc
 .claude/settings.local.json
 .vscode/settings.json
+
+# Local session handoff note (session-handoff skill)
+/HANDOFF.md
